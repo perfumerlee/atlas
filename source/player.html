@@ -1,0 +1,46 @@
+<main class="main">
+<section class="receiver" aria-label="라디오 플레이어">
+ <div class="stage">
+  <div class="head cap"><span class="flex"><span data-icon="world"></span><span id="band"></span></span><span id="channel">CH 01</span></div>
+  <div class="turntable" aria-hidden="true">
+   <div class="sleeve"><div id="cover"></div><div class="caption"><b>ILLVII</b><span id="edition"></span></div></div>
+   <div class="record"><div class="label" id="label"></div></div>
+  </div>
+  <div class="footline"><span id="sound"></span><span id="clock"></span></div>
+ </div>
+ <div class="console">
+  <div class="now">
+   <div class="info"><div class="meta"><span class="signal"></span><span id="state" role="status">재생 대기</span></div>
+    <h2 id="station" aria-live="polite" dir="auto"></h2>
+    <a class="stationlink" id="website" target="_blank" rel="noopener noreferrer" title="방송국 사이트 열기"><span id="detail"></span><span id="out" data-icon="external"></span></a>
+   </div>
+   <button class="icon save" id="save" data-icon="heart" aria-label="즐겨찾기"></button>
+  </div>
+  <div class="control">
+   <div class="controlset">
+    <button class="icon" id="prev" title="이전 방송국" aria-label="이전 방송국" data-icon="prev"></button>
+    <button class="play" id="play"></button>
+    <button class="icon" id="next" title="다음 방송국" aria-label="다음 방송국" data-icon="next"></button>
+   </div>
+   <div class="vol"><button class="icon" id="mute"></button><input type="range" min="0" max="100" value="55" id="volume" aria-label="볼륨"><span class="volval" id="volval"></span></div>
+   <label class="timer" id="timerlabel" title="자동 종료 타이머"><i data-icon="moon"></i><span id="remaining">타이머</span>
+    <select id="timer" aria-label="자동 종료 타이머"><option value="0">타이머 끄기</option><option value="15">15분 후 종료</option><option value="30">30분 후 종료</option><option value="45">45분 후 종료</option><option value="60">60분 후 종료</option><option value="90">90분 후 종료</option></select>
+   </label>
+  </div>
+  <div class="auto"><button class="autoswitch" id="auto" type="button" role="switch" aria-checked="true"><span class="switch"></span>자동 채널 전환</button>
+  <span id="rule"></span></div>
+  <p id="reason" role="status" hidden></p>
+ </div>
+</section>
+<aside aria-label="방송국 목록">
+ <div class="directory">
+  <div><strong id="summary"></strong><small id="source" role="status"></small></div>
+  <button class="icon" id="refresh" title="세계 클래식 방송국 새로고침" aria-label="세계 클래식 방송국 새로고침" data-icon="refresh"></button>
+ </div>
+ <div class="fields"><label class="search"><i data-icon="search"></i><input type="search" id="query" placeholder="방송국, 국가, 장르 검색" aria-label="방송국, 국가, 장르 검색" autocomplete="off" maxlength="90"></label>
+ <select id="region" aria-label="국가 선택"><option value="">모든 국가</option></select></div>
+ <div class="tabs"><button id="all" aria-pressed="true">전체 <span id="allcount" class="num"></span></button><button id="starred" aria-pressed="false">즐겨찾기 <span id="count" class="num">0</span></button><button id="original" aria-pressed="false">기본 <span class="num" id="presetTotal"></span></button></div>
+ <div id="stations" class="stations" tabindex="0" aria-label="방송국 선택"></div>
+ <div class="note"><span id="result"></span><button id="find">현재 채널 보기</button></div>
+</aside>
+</main>

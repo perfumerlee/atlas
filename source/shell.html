@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141516">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Music Atlas에서 전 세계 재즈와 클래식 라디오를 골라 들어보세요.">
+<title>Music Atlas · ILLVII</title>
+<style>
+<!-- PLAYER_CSS -->
+<!-- ATLAS_CSS -->
+</style>
+</head>
+<body data-page="home">
+<div class="shell">
+<header class="top">
+ <div class="flex">
+  <a class="logo" href="#home" aria-label="Music Atlas 홈"><!-- MARK --><h1><i id="word">Music</i> Atlas</h1></a>
+  <div class="brand cap">ILLVII<br>LISTENING ROOM</div>
+ </div>
+ <div class="flex topright">
+  <nav class="rooms" aria-label="Music Atlas 메뉴" hidden>
+   <a href="#home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-8 9 8v11h-6v-7H9v7H3Z"/></svg>홈</a>
+   <a href="#jazz">재즈</a>
+   <a href="#classic">클래식</a>
+  </nav>
+  <div class="time"><span class="cap">SEOUL</span><time id="seoul"></time></div>
+  <button class="icon" id="about" aria-label="사용법 및 출처" title="사용법 및 출처" data-icon="info"></button>
+ </div>
+</header>
+<main id="entrance" aria-label="장르 선택">
+ <!-- JAZZ_CARD -->
+ <!-- CLASSIC_CARD -->
+</main>
+<div id="studio" hidden></div>
+<noscript>라디오를 사용하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+<footer class="bottom">
+ <span class="signature">ILLVII <span>/</span> PRIVATE RADIO</span>
+ <span id="storageMsg" role="status" hidden>이 브라우저에서는 기록 저장이 제한돼요.</span>
+ <span class="shortcuts" hidden><kbd>SPACE</kbd> 재생 · 정지 <kbd>←</kbd><kbd>→</kbd> 방송국 이동</span>
+ <span class="version">MUSIC ATLAS &nbsp; v0.1</span>
+</footer>
+</div>
+<dialog id="guide" aria-labelledby="guideTitle">
+ <div class="head"><h2 id="guideTitle"><i>Music</i> Atlas <small>v0.1</small></h2><button class="icon" id="close" aria-label="닫기" data-icon="close" autofocus></button></div>
+ <p><b>음반을 고르세요</b><br>재즈는 FIP Jazz, 클래식은 KBS Classic FM으로 시작해요. 표지를 누르면 방송국 목록이 열리고, 아래 재생 버튼을 누르면 홈에서 바로 들을 수 있어요.</p>
+ <p><b>장르 이동</b><br>상단에서 홈, 재즈, 클래식을 오갈 수 있어요. 홈으로 돌아와도 방송은 계속돼요. 다른 장르로 옮기면 이전 방송과 예약한 타이머가 멈춰요.</p>
+ <p><b>방송국 찾기</b><br>국가와 방송국 이름으로 검색하거나 ‘스윙’, ‘바로크’, ‘바흐’ 같은 키워드를 입력해 보세요. 검색은 방송국 정보와 등록 장르를 기준으로 해요. 하트로 즐겨찾기에 추가하고 달 모양 버튼으로 종료 시간을 정할 수 있어요.</p>
+ <p><b>목록과 연결 상태</b><br>장르를 열면 Radio Browser에서 최근 검사에 통과한 HTTPS 채널을 불러와요. 6시간마다 갱신하고, 실패하면 저장된 목록이나 기본 채널을 사용해요. 사용 중인 브라우저와 지역에 따라 일부 방송은 연결이 제한될 수 있어요.</p>
+ <p>오류가 나거나 10초간 재생이 멈추면 같은 채널에 한 번 더 연결해요. 자동 전환을 켜 두면 두 번째 실패 후 현재 목록에서 최대 세 곳을 더 시도해요. 실패한 채널은 자동 전환에서 30분 동안 제외해요. 인터넷이 끊기면 복구를 기다려요.</p>
+ <p><b>내 기록</b><br>즐겨찾기와 마지막으로 들은 방송, 볼륨, 자동 전환 설정은 장르별로 이 브라우저에 저장해요. 저장이 제한되거나 파일을 옮기면 이전 기록이 보이지 않을 수 있어요.</p>
+ <small>방송국 정보 · <a href="https://www.radio-browser.info/" target="_blank" rel="noopener noreferrer">Radio Browser</a> / <a href="https://radio.kbs.co.kr/" target="_blank" rel="noopener noreferrer">KBS</a><br>국기 · <a href="https://github.com/jackocnr/intl-tel-input" target="_blank" rel="noopener noreferrer">intl-tel-input</a> &nbsp; 재생 · <a href="https://github.com/video-dev/hls.js" target="_blank" rel="noopener noreferrer">hls.js</a><br>참고 · <a href="https://iwjong.github.io/radio-jazz/" target="_blank" rel="noopener noreferrer">Radio Jazz</a> / <a href="https://iwjong.github.io/radio-klassik/" target="_blank" rel="noopener noreferrer">Radio Klassik</a></small>
+</dialog>
+<template id="room-template">
+<!-- PLAYER -->
+</template>
+<script>
+<!-- HLS -->
+</script>
+<script>
+'use strict';
+<!-- APP -->
+</script>
+</body>
+</html>
